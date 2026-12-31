@@ -10,7 +10,15 @@ and the controlled feedback for the next round.
 
 ## Installation
 
-The development version can be installed from GitHub:
+DelphiR is available on CRAN:
+
+``` r
+
+install.packages("DelphiR")
+```
+
+The development version, with the latest features, can be installed from
+GitHub:
 
 ``` r
 

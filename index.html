@@ -11,8 +11,8 @@
 <script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Statistical Analysis of Delphi Studies">
-<meta name="description" content="Tools for the statistical analysis of Delphi studies. Expert ratings collected over one or more rounds and on one or more indicators, such as impact and plausibility, are imported from spreadsheets or survey exports, validated against the rating scale and summarised through descriptive statistics, panel participation and item-level dispersion measures. Consensus is assessed with the interquartile-range criterion reviewed by von der Gracht (2012) &lt;doi:10.1016/j.techfore.2012.04.013&gt;, and stability between rounds with the Wilcoxon test or with a net-change criterion based on Scheibe, Skutsch and Schofer (1975). Items are then classified as consensus, unstable consensus, stable dissent or open, in order to identify those to be submitted to a further round. The package also provides data-entry templates, publication-quality figures and self-contained round reports in HTML or Microsoft Word format.">
-<meta property="og:description" content="Tools for the statistical analysis of Delphi studies. Expert ratings collected over one or more rounds and on one or more indicators, such as impact and plausibility, are imported from spreadsheets or survey exports, validated against the rating scale and summarised through descriptive statistics, panel participation and item-level dispersion measures. Consensus is assessed with the interquartile-range criterion reviewed by von der Gracht (2012) &lt;doi:10.1016/j.techfore.2012.04.013&gt;, and stability between rounds with the Wilcoxon test or with a net-change criterion based on Scheibe, Skutsch and Schofer (1975). Items are then classified as consensus, unstable consensus, stable dissent or open, in order to identify those to be submitted to a further round. The package also provides data-entry templates, publication-quality figures and self-contained round reports in HTML or Microsoft Word format.">
+<meta name="description" content="Expert ratings collected in Delphi studies over one or more rounds and on one or more indicators, such as impact and plausibility, are imported from spreadsheets or survey exports, validated against the rating scale and summarised through descriptive statistics, panel participation and item-level dispersion measures. Consensus is assessed with the interquartile-range criterion reviewed by von der Gracht (2012) &lt;doi:10.1016/j.techfore.2012.04.013&gt;, and stability between rounds with the Wilcoxon test or with a net-change criterion based on Scheibe, Skutsch and Schofer (1975, ISBN:978-0-201-04294-8). Items are then classified as consensus, unstable consensus, stable dissent or open, in order to identify those to be submitted to a further round. The package also provides data-entry templates, publication-quality figures and self-contained round reports in HTML or Microsoft Word format.">
+<meta property="og:description" content="Expert ratings collected in Delphi studies over one or more rounds and on one or more indicators, such as impact and plausibility, are imported from spreadsheets or survey exports, validated against the rating scale and summarised through descriptive statistics, panel participation and item-level dispersion measures. Consensus is assessed with the interquartile-range criterion reviewed by von der Gracht (2012) &lt;doi:10.1016/j.techfore.2012.04.013&gt;, and stability between rounds with the Wilcoxon test or with a net-change criterion based on Scheibe, Skutsch and Schofer (1975, ISBN:978-0-201-04294-8). Items are then classified as consensus, unstable consensus, stable dissent or open, in order to identify those to be submitted to a further round. The package also provides data-entry templates, publication-quality figures and self-contained round reports in HTML or Microsoft Word format.">
 <meta property="og:image" content="https://yuricalleo.github.io/DelphiR/logo.svg">
 </head>
 <body>
@@ -23,7 +23,7 @@
 
     <a class="navbar-brand me-2" href="index.html">DelphiR</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0.9003</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1.9000</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -59,8 +59,11 @@
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
-<p>The development version can be installed from GitHub:</p>
+<p>DelphiR is available on CRAN:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"DelphiR"</span><span class="op">)</span></span></code></pre></div>
+<p>The development version, with the latest features, can be installed from GitHub:</p>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages("remotes")</span></span>
 <span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"yuricalleo/DelphiR"</span><span class="op">)</span></span></code></pre></div>
 </div>
@@ -115,7 +118,7 @@
 <div class="section level2">
 <h2 id="example">Example<a class="anchor" aria-label="anchor" href="#example"></a>
 </h2>
-<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/yuricalleo/DelphiR" class="external-link">DelphiR</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Empty template to be filled in</span></span>
@@ -155,7 +158,7 @@
 <h2 id="interactive-application">Interactive application<a class="anchor" aria-label="anchor" href="#interactive-application"></a>
 </h2>
 <p><code><a href="reference/run_app.html">run_app()</a></code> opens an application in the web browser that covers the same workflow without writing code: import of the ratings and comments by choosing the columns of the file, tables, figures, the analysis of the comments, the round report and the feedback for the experts. The application also writes the R code that reproduces the analysis.</p>
-<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages(c("shiny", "bslib", "DT"))</span></span>
 <span><span class="fu"><a href="reference/run_app.html">run_app</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 </div>
@@ -219,6 +222,7 @@
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
 <ul class="list-unstyled">
+<li><a href="https://cloud.r-project.org/package=DelphiR" class="external-link">View on CRAN</a></li>
 <li><a href="https://github.com/yuricalleo/DelphiR/" class="external-link">Browse source code</a></li>
 <li><a href="https://github.com/yuricalleo/DelphiR/issues" class="external-link">Report a bug</a></li>
 </ul>
@@ -249,6 +253,7 @@
 <div class="dev-status">
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
+<li><a href="https://CRAN.R-project.org/package=DelphiR" class="external-link"><img src="https://www.r-pkg.org/badges/version/DelphiR" alt="CRAN status"></a></li>
 <li><a href="https://github.com/yuricalleo/DelphiR/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/yuricalleo/DelphiR/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
 </ul>
 </div>

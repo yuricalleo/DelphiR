@@ -55,9 +55,9 @@
   comments of the panel reported anonymously, as a table or as an HTML
   or Word document.
 
-## DelphiR 0.1.0
+## DelphiR 0.1.1
 
-First release.
+First release on CRAN.
 
 ### Data import and validation
 
