@@ -1,6 +1,7 @@
 # DelphiR <img src="man/figures/logo.png" align="right" height="139" alt="DelphiR logo" />
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/DelphiR)](https://CRAN.R-project.org/package=DelphiR)
 [![R-CMD-check](https://github.com/yuricalleo/DelphiR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/yuricalleo/DelphiR/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
@@ -14,7 +15,14 @@ round.
 
 ## Installation
 
-The development version can be installed from GitHub:
+DelphiR is available on CRAN:
+
+```r
+install.packages("DelphiR")
+```
+
+The development version, with the latest features, can be installed from
+GitHub:
 
 ```r
 # install.packages("remotes")

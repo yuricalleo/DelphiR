@@ -1,7 +1,12 @@
-## Submission
+## Resubmission
 
-This is the first submission of DelphiR, a package for the statistical
-analysis of Delphi studies.
+This is a resubmission of the first submission of DelphiR (version 0.1.0).
+In this version I have:
+
+* rewritten the Description field so that it no longer starts with
+  "Tools for";
+* added a link to Scheibe, Skutsch and Schofer (1975), a book chapter
+  without a DOI, in the form authors (year, ISBN:...).
 
 ## R CMD check results
 
